@@ -58,7 +58,7 @@ I'm a Computer Science graduate specializing in Software Engineering, passionate
 
 My first mobile application development project, built to gain practical experience in Android development. It includes messaging functionality, database storage, media attachments, and multilingual support.
 
-**Technologies:** Android Studio, SQLite.
+**Technologies:** Java/Kotlin, Android Studio, SQLite.
 
 **2. BalanceSphere+ – Work-Life Balance Management System**
 
