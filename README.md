@@ -1,5 +1,5 @@
 
-# Hi there, I'm Tharun Abhishek! 👋
+# Hi there, I'm Tharun Abhishek ! 👋
 
 ### 💻 Entry-Level Software Engineer | Mobile & Web Application Development
 
