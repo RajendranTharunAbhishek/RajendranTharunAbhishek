@@ -81,7 +81,7 @@ A digital work-life balance management application designed to help employees or
 
 ### 🤝 Connect With Me
 
-- 💼 LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/tharun-abhishek-221b46454)
+- 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/tharun-abhishek-221b46454/)
 - 🐙 GitHub: [RajendranTharunAbhishek](https://github.com/RajendranTharunAbhishek)
 
 ---
