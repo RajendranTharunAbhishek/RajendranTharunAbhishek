@@ -86,4 +86,4 @@ A digital work-life balance management application designed to help employees or
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile !
